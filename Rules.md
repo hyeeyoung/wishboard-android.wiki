@@ -31,3 +31,9 @@ main-home-folder
 4. PR이 main branch로 merge
 5. merge 후 feature branch 제거
 6. issue close
+
+
+## Code Convention
+
+1. 변수명은 camel case사용
+2. Reformat Code로 코드 정리
