@@ -15,12 +15,12 @@
 |refactor|리팩토링|
 
 ### Branch Name
-branchName-변경사항
+branchName-변경 사항
 main-home-folder
 
 ### Merge
-1. 개인이 작업한 브랜치를 원격 저장소에 push한 후 **Pull requests** 를 작성한다.
-2. 필요시 다른 팀원에게 PR요청, PR을 받은 팀원은 ****코드에 대한 리뷰를 작성한다.
+1. 개인이 작업한 브랜치를 원격 저장소에 push한 후 **PR** 보내기
+2. 필요시 다른 팀원에게 PR요청, PR받은 팀원은 코드에 대한 리뷰를 작성
 3. 팀원이 수정을 요청하면 로컬에서 수정 후 다시 push (수정 완료 슬랙에 공지)
 4. 각자 merge (단, 다른 팀원이 수정을 요청한 경우, merge 동의를 받아야 함)
 
