@@ -11,7 +11,7 @@
 |delete|코드 삭제|
 |mod|코드 수정|
 |fix|버그 수정|
-|chore||
+|chore|동작에 영향을 주지 않는 변경 사항|
 
 ### Branch Name
 branchName-변경사항
