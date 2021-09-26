@@ -12,6 +12,7 @@
 |mod|코드 수정|
 |fix|버그 수정|
 |chore|동작에 영향을 주지 않는 변경 사항|
+|refactor|리팩토링|
 
 ### Branch Name
 branchName-변경사항
