@@ -1,8 +1,8 @@
 ## Git Convention
 
 ### Commit Message
-category: 변경사항 요약
-feat: 홈화면 폴더 가로스크롤 구현
+[category] 변경사항 요약
+[feat] 홈화면 폴더 가로스크롤 구현
 
 |category|description|
 |---|---|
