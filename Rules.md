@@ -15,8 +15,8 @@
 |refactor|리팩토링|
 
 ### Branch Name
-branchName-변경 사항
-main-home-folder
+branchName-category-변경 사항
+main-feat-home-folder
 
 ### Merge
 1. 개인이 작업한 브랜치를 원격 저장소에 push한 후 **PR** 보내기
