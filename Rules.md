@@ -2,6 +2,7 @@
 
 ### Commit Message
 [category] 변경사항 요약
+
 [feat] 홈화면 폴더 가로스크롤 구현
 
 |category|description|
@@ -16,6 +17,7 @@
 
 ### Branch Name
 branchName-category-변경 사항
+
 main-feat-home-folder
 
 ### Merge
